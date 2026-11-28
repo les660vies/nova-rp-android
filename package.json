@@ -1,0 +1,17 @@
+{
+  "name": "nova-rp-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application Android Nova RP avec Firebase",
+  "scripts": {
+    "build": "echo Web assets ready",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

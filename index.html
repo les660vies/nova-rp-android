@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Nova RP</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">🇫🇷 NOVA RP</div><div id="authStatus">Non connecté</div></header>
+<nav>
+  <button data-tab="news" class="active">Actualités</button>
+  <button data-tab="recruit">Recrutement</button>
+  <button data-tab="about">À propos</button>
+  <button data-tab="admin">Administration</button>
+</nav>
+<main>
+  <section id="news" class="tab active">
+    <h1>Actualités</h1>
+    <div id="sessionList"></div>
+    <h2>Dernières actualités</h2>
+    <div id="newsList"><p class="muted">Chargement…</p></div>
+  </section>
+  <section id="recruit" class="tab">
+    <h1>Recrutement</h1>
+    <p>Tu souhaites rejoindre Nova RP ? Contacte l'administration.</p>
+    <a class="button" href="mailto:administrationnovarp@gmail.com?subject=Candidature%20Nova%20RP">Envoyer une candidature</a>
+  </section>
+  <section id="about" class="tab">
+    <h1>À propos</h1>
+    <p>Nova RP — communauté roleplay française sur Emergency Hamburg.</p>
+    <p>Liberté, égalité, fraternité.</p>
+  </section>
+  <section id="admin" class="tab">
+    <h1>Administration</h1>
+    <div id="loginBox" class="panel">
+      <p>Connexion réservée à l'administration.</p>
+      <input id="email" type="email" placeholder="Adresse e-mail">
+      <input id="password" type="password" placeholder="Mot de passe">
+      <button id="loginBtn">Se connecter</button>
+      <p id="loginMessage" class="muted"></p>
+    </div>
+    <div id="adminBox" class="panel hidden">
+      <p id="adminMessage"></p>
+      <button id="logoutBtn" class="secondary">Se déconnecter</button>
+      <hr>
+      <h2>Publier une actualité</h2>
+      <input id="newsTitle" placeholder="Titre">
+      <textarea id="newsBody" placeholder="Contenu de l'actualité"></textarea>
+      <button id="publishNews">Publier l'actualité</button>
+      <hr>
+      <h2>Créer une session RP</h2>
+      <input id="sessionTitle" placeholder="Titre de la session">
+      <input id="discordCode" placeholder="Code / lien Discord (facultatif)">
+      <input id="serverCode" placeholder="Code du serveur">
+      <input id="startTime" placeholder="Heure de début (facultatif)">
+      <textarea id="sessionInfo" placeholder="Informations complémentaires (facultatif)"></textarea>
+      <button id="publishSession">Publier la session</button>
+    </div>
+  </section>
+</main>
+<footer>Nova RP 🇫🇷 · Emergency Hamburg</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
